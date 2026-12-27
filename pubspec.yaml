@@ -1,0 +1,31 @@
+name: transaction_list_view
+description: >-
+  A transaction history list for banking and wallet apps, with date grouping,
+  search, filters, skeleton loading and cursor-based infinite scroll.
+version: 0.1.0
+homepage: https://github.com/Zunairshaikh19/transaction_list_view
+repository: https://github.com/Zunairshaikh19/transaction_list_view
+topics:
+  - fintech
+  - banking
+  - list
+  - pagination
+  - widget
+screenshots:
+  - description: The list, dark mode, filters, search and the error state.
+    path: doc/screenshots/overview.png
+
+environment:
+  sdk: ^3.14.0
+  flutter: ">=3.50.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  intl: ^0.20.2
+  material_ui: ^1.1.0
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
